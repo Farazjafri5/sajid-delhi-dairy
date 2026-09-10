@@ -302,10 +302,34 @@ export const defaultSiteContent: SiteContent = {
     "profileUrl": "https://www.instagram.com/socialdiariesagency.co/",
     "autoSync": true,
     "hiddenPostIds": [
-      "393363286"
+      "393363286",
+      "393373554",
+      "393370143",
+      "393363519",
+      "393363520",
+      "393363521",
+      "393363522",
+      "393363523",
+      "393363524",
+      "393363285",
+      "393362564",
+      "393362565",
+      "393362566"
     ],
     "hiddenPermalinks": [
-      "https://www.instagram.com/reel/Dcab910vVUV/"
+      "https://www.instagram.com/reel/Dcab910vVUV/",
+      "https://www.instagram.com/reel/DcbJtv5vQfg/",
+      "https://www.instagram.com/p/Dca8QVTE9eN/",
+      "https://www.instagram.com/p/Dcadw_TkyhZ/",
+      "https://www.instagram.com/p/DcaduTsE84V/",
+      "https://www.instagram.com/p/DcadrSeE3cr/",
+      "https://www.instagram.com/p/DcadorHk-OK/",
+      "https://www.instagram.com/p/DcadlLXkxQ1/",
+      "https://www.instagram.com/p/DcadiIWkyCM/",
+      "https://www.instagram.com/p/DcacGz4E6DN/",
+      "https://www.instagram.com/p/DcaY81tE1mQ/",
+      "https://www.instagram.com/p/DcaYZC1Ez5u/",
+      "https://www.instagram.com/reel/DcUKFnLTbzT/"
     ]
   },
   "contactSettings": {
