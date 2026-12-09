@@ -302,7 +302,6 @@ export const defaultSiteContent: SiteContent = {
     "profileUrl": "https://www.instagram.com/socialdiariesagency.co/",
     "autoSync": true,
     "hiddenPostIds": [
-      "393363286",
       "393373554",
       "393370143",
       "393363519",
@@ -317,7 +316,6 @@ export const defaultSiteContent: SiteContent = {
       "393362566"
     ],
     "hiddenPermalinks": [
-      "https://www.instagram.com/reel/Dcab910vVUV/",
       "https://www.instagram.com/reel/DcbJtv5vQfg/",
       "https://www.instagram.com/p/Dca8QVTE9eN/",
       "https://www.instagram.com/p/Dcadw_TkyhZ/",
